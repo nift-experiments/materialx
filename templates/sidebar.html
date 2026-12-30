@@ -1,0 +1,41 @@
+<aside class="sidebar">
+  <nav>
+    <div class="logo"><a href="/index.html"><img alt="MaterialX" src="/images/MaterialXLogoSmallA.png"></a></div>
+    <button class="menu-button" type="button" data-menu-toggle hidden aria-expanded="false" aria-controls="mx-nav">
+      <svg aria-hidden="true" width="18" height="14" viewBox="0 0 18 14"><path d="M0 1h18M0 7h18M0 13h18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      Menu
+    </button>
+    <div id="mx-nav">
+    <ul>
+      <li><a href="/Specification.html">MaterialX Specification</a><ul><li><a href="/Specification.html#CurrentSpec">Current Specification</a></li><li><a href="/Specification.html#RevisionHistory">Revision History</a></li></ul></li>
+      <li><a href="/DeveloperReference.html">Developer Reference</a><ul><li><a href="/DeveloperReference.html#DeveloperGuide">Developer Guide</a></li><li><a href="/DeveloperReference.html#ExampleCode">Example Code</a></li><li><a href="/DeveloperReference.html#ExampleFiles">Example MaterialX Files</a></li><li><a href="/DeveloperReference.html#Discussion">Discussion Forum</a></li><li><a href="/DeveloperReference.html#LogoImages">MaterialX Logo Images</a></li></ul></li>
+      <li><a href="/Tools.html">Rendering and Tools</a><ul><li><a href="/Tools.html#ShaderGen">ShaderGen</a></li><li><a href="/Tools.html#Viewer">MaterialX Viewer</a></li><li><a href="/Tools.html#GraphEditor">MaterialX Graph Editor</a></li><li><a href="/Tools.html#WebViewer">MaterialX Web Viewer</a></li></ul></li>
+      <li><a href="/ThirdPartySupport.html">Third-Party MaterialX Support</a></li>
+      <li><a href="/Contributing.html">Contributing to MaterialX</a></li>
+      <li><a href="/documents/Specification/index.html">Specification Documents</a><ul>
+        <li><a href="/documents/Specification/MaterialX.Specification.html">Core Specification</a></li>
+        <li><a href="/documents/Specification/MaterialX.StandardNodes.html">Standard Nodes</a></li>
+        <li><a href="/documents/Specification/MaterialX.PBRSpec.html">PBR Shading Nodes</a></li>
+        <li><a href="/documents/Specification/MaterialX.NPRSpec.html">NPR Shading Nodes</a></li>
+        <li><a href="/documents/Specification/MaterialX.GeomExts.html">Geometry Extensions</a></li>
+        <li><a href="/documents/Specification/MaterialX.Supplement.html">Supplemental Notes</a></li>
+        <li><a href="/documents/Specification/MaterialX.Proposals.html">Proposals</a></li>
+      </ul></li>
+      <li><a href="/documents/DeveloperGuide/MainPage.html">Developer Guide Documents</a><ul>
+        <li><a href="/documents/DeveloperGuide/GraphEditor.html">Graph Editor</a></li>
+        <li><a href="/documents/DeveloperGuide/ShaderGeneration.html">Shader Generation</a></li>
+        <li><a href="/documents/DeveloperGuide/Versioning.html">Versioning</a></li>
+        <li><a href="/documents/DeveloperGuide/Viewer.html">Viewer</a></li>
+      </ul></li>
+      <li><a href="/docs/api/annotated.html">C++ API Reference</a></li>
+      <li><a href="https://github.com/AcademySoftwareFoundation/MaterialX/blob/main/LICENSE">License</a></li>
+    </ul>
+    <ul class="site-links">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/docs/api/index.html">Developer Guide</a></li>
+      <li><a href="https://github.com/AcademySoftwareFoundation/MaterialX">GitHub</a></li>
+    </ul>
+    </div>
+  </nav>
+  <script>{(function(){const nav=document.querySelector('.sidebar nav');const b=nav.querySelector('[data-menu-toggle]');if(!b)return;const set=(o)=>b.setAttribute('aria-expanded',String(o));set(false);b.hidden=false;b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});})()}</script>
+</aside>
