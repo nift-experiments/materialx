@@ -1,0 +1,144 @@
+{
+  "project": "materialx",
+  "variant": "faithful",
+  "campaign": "Round 2",
+  "host": "g6-dedicated-4 4vCPU/8GiB us-sea",
+  "results": {
+    "cold_source_to_site_seconds": {
+      "n": 3,
+      "median": 3.2539,
+      "min": 3.21,
+      "max": 3.3008,
+      "samples": [
+        3.21,
+        3.2539,
+        3.3008
+      ]
+    },
+    "prepared_input_full_seconds": {
+      "n": 3,
+      "median": 0.3643,
+      "min": 0.3627,
+      "max": 0.3667,
+      "samples": [
+        0.3627,
+        0.3643,
+        0.3667
+      ]
+    },
+    "settled_no_change_seconds": {
+      "n": 10,
+      "median": 0.0781,
+      "min": 0.0763,
+      "max": 0.0815,
+      "samples": [
+        0.0763,
+        0.0767,
+        0.0771,
+        0.0778,
+        0.078,
+        0.0782,
+        0.0787,
+        0.0791,
+        0.0791,
+        0.0815
+      ]
+    },
+    "settled_no_change_rebuilt": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ordinary_doc_edit_seconds": {
+      "n": 5,
+      "median": 0.2922,
+      "min": 0.2879,
+      "max": 0.2979,
+      "samples": [
+        0.2879,
+        0.2908,
+        0.2922,
+        0.2941,
+        0.2979
+      ]
+    },
+    "ordinary_doc_edit_rebuilt": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "api_doc_edit_seconds": {
+      "n": 5,
+      "median": 0.2976,
+      "min": 0.2848,
+      "max": 0.3026,
+      "samples": [
+        0.2848,
+        0.294,
+        0.2976,
+        0.3007,
+        0.3026
+      ]
+    },
+    "api_doc_edit_rebuilt": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "template_edit_seconds": {
+      "n": 5,
+      "median": 0.0894,
+      "min": 0.0842,
+      "max": 0.0905,
+      "samples": [
+        0.0842,
+        0.0876,
+        0.0894,
+        0.0897,
+        0.0905
+      ]
+    },
+    "template_edit_rebuilt": [
+      19,
+      19,
+      19,
+      19,
+      19
+    ],
+    "add_document_seconds": {
+      "n": 3,
+      "median": 0.2577,
+      "min": 0.2548,
+      "max": 0.2582,
+      "samples": [
+        0.2548,
+        0.2577,
+        0.2582
+      ]
+    },
+    "delete_document_seconds": {
+      "n": 3,
+      "median": 0.2085,
+      "min": 0.2055,
+      "max": 0.2145,
+      "samples": [
+        0.2055,
+        0.2085,
+        0.2145
+      ]
+    },
+    "add_delete_output_ok": true
+  },
+  "round1_reference": "see evidence/round2 and report historical sections"
+}
