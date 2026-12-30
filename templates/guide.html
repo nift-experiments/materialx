@@ -1,0 +1,29 @@
+$[mp := "generated/routes/" + page.name + ".json"]$[d := inject(mp)]<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaterialX - $[html_escape(d.title)]</title>
+<meta name="description" content="$[attr_escape(d.description)]">
+<meta name="generator" content="Nift">
+<link rel="icon" href="/faviconMX.ico">
+<link rel="stylesheet" href="/style/default.css">
+<link rel="stylesheet" href="/assets/mx.css">
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+@input('templates/sidebar.html')
+<div class="page">
+@input('templates/header.html')
+@if(d.heading){<h1 class="page-title">$[html_escape(d.heading)]</h1><hr>}
+<main class="content">
+$[d.body]
+</main>
+</div>
+@input('templates/footer.html')
+<div class="nift-search-dialog" id="search-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="search-title"><div class="nift-search-panel"><div class="nift-search-head"><h2 id="search-title">Search MaterialX</h2><button class="clean-btn" type="button" data-search-close aria-label="Close search">×</button></div><input id="search-input" class="nift-search-input" type="search" placeholder="Search documentation..." autocomplete="off" aria-label="Search documentation"><div id="search-results" class="nift-search-results"></div><p id="search-status" class="nift-search-status" aria-live="polite"></p></div></div>
+<button class="nift-search-fab" type="button" data-search-open aria-label="Search documentation">Search <kbd>/</kbd></button>
+<script src="/assets/app.js" defer></script>
+<div hidden aria-hidden="true">@content</div>
+</body>
+</html>
